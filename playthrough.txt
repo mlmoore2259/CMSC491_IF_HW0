@@ -1,0 +1,13 @@
+go east
+take hatchet
+go west
+go north
+take letter
+go down
+go down
+read letter
+enter middle door
+enter right door
+enter left door
+go north
+attack strange man with hatchet
